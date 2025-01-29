@@ -1,0 +1,111 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+html{
+    font-family: 'Noto Sans', 'sans-serif';
+    color: white;
+}
+
+
+body{
+    background-image: url(assets/bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(63, 63, 63, 0.6);
+    
+}
+
+.logo{
+    font-weight: bolder;
+    padding: 0 25px;
+
+}
+
+.logo span{
+    color:rgb(25, 125, 198) ;
+}
+
+.navigation_cls ul {
+    margin-right: 20px;
+}
+
+.navigation_cls li {
+    display: inline-block;
+    padding: 10px;    
+   
+}
+
+.navigation_cls a {
+    text-underline-offset: 0.2rem;
+    color: white;
+    text-decoration-line: underline 0.15rem;
+    transition: 400ms ease, text-decoration-color 400ms;
+    
+}
+
+.navigation_cls a:hover{
+    text-decoration-color: rgb(25, 128, 197);
+    text-underline-offset: 0.4rem;
+}
+
+
+
+.information {
+   
+    margin: 20px;
+    padding: 2em;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(65,65,65, 0.6);
+    box-shadow: 6px 2px 11px white;
+    border-radius: 20px;
+}
+
+.info_in {
+    z-index: 1;
+    
+}
+
+.info_in .my_name{ 
+    text-shadow:2px 2px  5px rgb(25, 125, 198);
+
+}
+
+.image_me img{
+    clip-path:ellipse(30%) ;
+    width: 200px;
+    border-radius:5px ;
+}
+
+
+.pages{
+    
+    display: inline-flex;
+    justify-content: space-evenly;
+    margin: 10px;
+    
+}
+
+.pages img {
+    margin: 8px;
+    padding: 7px;
+    border: 3px solid white;
+    border-radius: 50%;
+    transition: 400ms ease;
+}
+
+.pages img:hover {
+    border: 3px solid rgb(25, 125, 198);
+    scale:1.1;
+}
+
